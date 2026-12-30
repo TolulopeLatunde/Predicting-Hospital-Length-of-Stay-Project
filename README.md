@@ -1,6 +1,6 @@
 # Hospital length-of-stay prediction
 
-I wanted to see whether a regression model could estimate hospital stays more accurately than a simple median baseline. I used a synthetic benchmark to show how to compare the models for a capacity-planning question.
+This synthetic benchmark tests whether a regression model can estimate hospital stays more accurately than a median baseline. It shows how to compare prediction errors for a capacity-planning question.
 
 ## Reproducible benchmark
 
@@ -24,7 +24,7 @@ The benchmark uses synthetic records. To evaluate performance on real admissions
 
 ## Original exploratory work
 
-`Lenght of Stay.ipynb` contains the original experiments with Random Forest, Decision Tree, XGBoost, stacking and clustering. Its source dataset is described at https://microsoft.github.io/r-server-hospital-length-of-stay/input_data.html. The notebook records my early experiments. Use the benchmark above to reproduce the evaluation, as the original notebook has local paths and inconsistent inference preprocessing.
+`Lenght of Stay.ipynb` contains the original experiments with Random Forest, Decision Tree, XGBoost, stacking and clustering. Its source dataset is described at https://microsoft.github.io/r-server-hospital-length-of-stay/input_data.html. The notebook records the early experiments. Use the benchmark above to reproduce the evaluation, as the original notebook has local paths and inconsistent inference preprocessing.
 
 ## Related work
 
