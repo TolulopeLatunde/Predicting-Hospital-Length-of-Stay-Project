@@ -1,7 +1,6 @@
 # Hospital length-of-stay prediction
 
-## Decision problem
-Estimate admission duration to explore potential applications in hospital capacity planning. This is a portfolio study, not a clinical decision tool.
+I wanted to see whether a regression model could estimate hospital stays more accurately than a simple median baseline. I used a synthetic benchmark to show how to compare the models for a capacity-planning question.
 
 ## Reproducible benchmark
 
@@ -21,15 +20,15 @@ The default benchmark uses 600 deterministic synthetic rows with artificial feat
 - Holdout MAE and RMSE in target units, R-squared, and baseline MAE.
 - Exported actual, predicted and residual values for downstream BI analysis.
 
-The synthetic benchmark demonstrates mechanics, not real-world accuracy. Real-data use requires verifying feature availability at prediction time, patient grouping, temporal validation, subgroup performance and data licensing. No clinical deployment or realised savings are claimed.
+The benchmark uses synthetic records. To evaluate performance on real admissions, check data licensing, group records by patient where appropriate, validate across time and subgroups, and use only features available at the point of prediction.
 
 ## Original exploratory work
 
-`Lenght of Stay.ipynb` contains the original experiments with Random Forest, Decision Tree, XGBoost, stacking and clustering. Its source dataset is described at https://microsoft.github.io/r-server-hospital-length-of-stay/input_data.html. The notebook is retained for historical context; it contains environment-specific paths and inconsistent inference preprocessing and is not the recommended execution path.
+`Lenght of Stay.ipynb` contains the original experiments with Random Forest, Decision Tree, XGBoost, stacking and clustering. Its source dataset is described at https://microsoft.github.io/r-server-hospital-length-of-stay/input_data.html. The notebook records my early experiments. Use the benchmark above to reproduce the evaluation, as the original notebook has local paths and inconsistent inference preprocessing.
 
 ## Related work
 
 - [Hospital data warehouse](https://github.com/TolulopeLatunde/Scalable-Data-Engineering-of-Hospital-Length-of-Stay)
 - [Tableau visualisation](https://github.com/TolulopeLatunde/Hospital-Length-of-Stay-Visualisation-Tableau)
 
-The new benchmark exports a BI-ready CSV; automated integration with the other repositories is not yet established.
+Use the benchmark's CSV manually with the related Tableau analysis.
